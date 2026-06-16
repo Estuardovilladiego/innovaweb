@@ -11,7 +11,7 @@ export const SITE = {
   whatsappNumber: "573205053434",
   whatsappMessage:
     "Hola, vi su página web y me gustaría recibir una cotización.",
-  url: "https://innovaweb.vercel.app",
+  url: "https://innovaweb-alpha.vercel.app",
 } as const;
 
 export const TEACHING = {
